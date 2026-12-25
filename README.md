@@ -1,0 +1,19 @@
+# 요리 게임 (이름 미정) — 플레이 판
+
+골목 끝 작은 식당에서 스테이크와 버거를 굽고, 별난 주문을 알아맞히며 셰프로 커 가는 게임의 개발 중 플레이 판입니다. (Windows)
+
+## 받는 법
+
+1. 오른쪽 **Releases**에서 가장 위(최신) 판의 `CookingGame_<버전>.zip`을 받습니다.
+2. 압축을 풀고 `CookingGame` 폴더의 `CookingGame.exe`를 실행합니다.
+3. Windows가 "PC 보호" 창을 띄우면 **추가 정보 → 실행**을 누릅니다.
+
+새 판이 나오면 새 압축 파일을 받아 풀면 됩니다. 저장은 PC에 따로 남아 있어 그대로 이어집니다. 바뀐 내용은 각 Release에 적혀 있습니다.
+
+## 조작
+
+WASD·방향키 이동 · Space 집기·놓기 · Ctrl 뒤집기·썰기·만들기 · E 불 조절 · F 눌러 보기 · Esc 멈춤
+
+## 쓴 것
+
+게임 틀 [daltonbr/Undercooked](https://github.com/daltonbr/Undercooked) (MIT), 음식 모델 KayKit Restaurant Bits (CC0), 글꼴 Pretendard (OFL). 라이선스 전문은 압축 파일의 `licenses` 폴더에 있습니다.
